@@ -18,3 +18,4 @@ Trentuno ovaj sistem radi ako imamo jednog lika, u planu je napraviti da radi i 
 * Glavni meni i Loading screen 
 * Doradjivanje scene
 * Osvetljenje
+* Poboljsanje Fade efekta za zaklanjajuce objekte
